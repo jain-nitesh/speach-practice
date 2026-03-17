@@ -1,0 +1,11 @@
+gradio>=5.0
+opencv-python-headless>=4.8
+mediapipe>=0.10.9
+vosk>=0.3.45
+sounddevice>=0.4
+numpy>=1.24
+librosa>=0.10
+matplotlib>=3.7
+requests>=2.31
+scipy>=1.11
+rapidfuzz>=3.0
